@@ -1,0 +1,21 @@
+# Foundry
+/cache/
+/out/
+/broadcast/
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
